@@ -265,7 +265,7 @@ function ScheduleShiftList({
       dayShifts.forEach((s) => {
         result.push(
           <CompListItemText
-            key={s.userID + s.start.toISO()}
+            key={`${day.toISO()}-${s.userID}-${s.start.toISO()}`}
             title={s.user?.name || ''}
             subText={getShiftDetails(s, day)}
             icon={<UserAvatar userID={s.userID} />}
